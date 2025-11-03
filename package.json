@@ -1,15 +1,16 @@
 {
-  "name": "dodge-tool-backend",
+  "name": "dodge-tracker",
   "version": "1.0.0",
-  "description": "Backend for the Riot API dodge tool.",
+  "description": "League of Legends Champion Dodge Tracker",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
-  "dependencies": {
-    "express": "^4.19.2",
-    "node-fetch": "^2.7.0"
-  },
+  "keywords": ["league-of-legends", "dodge", "tracker"],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
 }
